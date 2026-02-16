@@ -1,0 +1,13 @@
+SHAP Global Feature Importance for XGBoost
+==================================================
+              feature  importance_shap
+    maxCodeChurnUntil         0.328110
+ numberOfAuthorsUntil         0.316591
+   numberOfFixesUntil         0.283404
+      linesAddedUntil         0.268088
+ maxLinesRemovedUntil         0.255433
+numberOfVersionsUntil         0.153656
+   avgLinesAddedUntil         0.119301
+    linesRemovedUntil         0.093808
+       codeChurnUntil         0.070965
+   maxLinesAddedUntil         0.005403

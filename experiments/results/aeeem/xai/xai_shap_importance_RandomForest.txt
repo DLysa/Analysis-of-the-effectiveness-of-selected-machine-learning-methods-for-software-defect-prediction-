@@ -1,0 +1,13 @@
+SHAP Global Feature Importance for RandomForest
+==================================================
+              feature  importance_shap
+    maxCodeChurnUntil         0.055478
+      linesAddedUntil         0.043093
+   numberOfFixesUntil         0.040518
+numberOfVersionsUntil         0.035104
+   avgLinesAddedUntil         0.028676
+ numberOfAuthorsUntil         0.028518
+ maxLinesRemovedUntil         0.027423
+       codeChurnUntil         0.021188
+    linesRemovedUntil         0.020387
+   maxLinesAddedUntil         0.017613

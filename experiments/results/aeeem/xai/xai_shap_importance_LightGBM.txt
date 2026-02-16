@@ -1,0 +1,13 @@
+SHAP Global Feature Importance for LightGBM
+==================================================
+              feature  importance_shap
+ numberOfAuthorsUntil         0.444808
+   numberOfFixesUntil         0.388394
+      linesAddedUntil         0.304047
+numberOfVersionsUntil         0.300904
+    maxCodeChurnUntil         0.286694
+ maxLinesRemovedUntil         0.259449
+       codeChurnUntil         0.145189
+   avgLinesAddedUntil         0.127281
+    linesRemovedUntil         0.116981
+   maxLinesAddedUntil         0.031418

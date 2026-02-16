@@ -1,0 +1,35 @@
+LIME Analysis Report for RandomForest
+==================================================
+
+Case: TruePositive (Index: 10)
+Predicted Probabilities: [0.44534668 0.55465332]
+Top Features & Weights:
+  numberOfFixesUntil <= 0.00               : -0.0739
+  linesAddedUntil > 0.01                   : 0.0479
+  codeChurnUntil > 0.19                    : 0.0338
+  avgLinesAddedUntil > 0.01                : 0.0231
+  0.00 < linesRemovedUntil <= 0.00         : -0.0172
+  maxCodeChurnUntil > 0.02                 : 0.0133
+  0.13 < numberOfAuthorsUntil <= 0.20      : 0.0080
+  maxLinesRemovedUntil > 0.01              : -0.0063
+  maxLinesAddedUntil > 0.02                : 0.0041
+  0.02 < numberOfVersionsUntil <= 0.04     : 0.0031
+
+--------------------------------------------------
+
+Case: FalsePositive (Index: 0)
+Predicted Probabilities: [0.40125153 0.59874847]
+Top Features & Weights:
+  numberOfAuthorsUntil > 0.40              : -0.0586
+  linesAddedUntil > 0.01                   : 0.0437
+  numberOfFixesUntil > 0.01                : -0.0378
+  codeChurnUntil > 0.19                    : 0.0314
+  avgLinesAddedUntil > 0.01                : 0.0226
+  maxCodeChurnUntil > 0.02                 : 0.0146
+  maxLinesRemovedUntil > 0.01              : -0.0130
+  linesRemovedUntil > 0.00                 : 0.0095
+  0.02 < numberOfVersionsUntil <= 0.04     : 0.0084
+  maxLinesAddedUntil > 0.02                : 0.0025
+
+--------------------------------------------------
+

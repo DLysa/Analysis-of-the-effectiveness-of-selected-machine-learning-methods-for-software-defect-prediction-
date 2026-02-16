@@ -1,0 +1,13 @@
+SHAP Global Feature Importance for LightGBM
+==================================================
+  feature  importance_shap
+      loc         0.693827
+    iv(g)         0.492289
+    ev(g)         0.227240
+     v(g)         0.130994
+        l         0.126744
+        d         0.113670
+        i         0.076669
+        v         0.064438
+        n         0.052285
+uniq_Opnd         0.039203

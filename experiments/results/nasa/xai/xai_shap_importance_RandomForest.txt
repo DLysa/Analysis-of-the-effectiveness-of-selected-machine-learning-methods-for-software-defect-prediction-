@@ -1,0 +1,13 @@
+SHAP Global Feature Importance for RandomForest
+==================================================
+  feature  importance_shap
+      loc         0.085298
+    iv(g)         0.064699
+    ev(g)         0.040114
+     v(g)         0.020907
+        l         0.015446
+        i         0.014491
+uniq_Opnd         0.013912
+        d         0.011949
+        v         0.011042
+        n         0.010948

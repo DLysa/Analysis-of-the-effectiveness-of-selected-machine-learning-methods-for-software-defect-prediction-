@@ -1,0 +1,13 @@
+SHAP Global Feature Importance for XGBoost
+==================================================
+  feature  importance_shap
+      loc         0.581474
+    iv(g)         0.336998
+    ev(g)         0.197897
+        d         0.091369
+        n         0.059817
+        i         0.058559
+        l         0.041247
+     v(g)         0.034918
+        v         0.023825
+uniq_Opnd         0.008851
